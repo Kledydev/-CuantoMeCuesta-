@@ -11,10 +11,50 @@ const geist = Geist({
   subsets: ["latin"],
 });
 
+const siteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://cuantomecuesta-mvp.vercel.app";
+const siteName = "¿CuántoMeCuesta?";
+const siteDescription =
+  "Publica tu necesidad, recibe cotizaciones de profesionales y compara precios, propuestas y tiempos de entrega en un solo lugar.";
+
 export const metadata: Metadata = {
-  title: "¿CuántoMeCuesta? — Encuentra el mejor precio para tus servicios",
-  description:
-    "Publica tu necesidad, recibe cotizaciones de profesionales y compara precios, propuestas y tiempos de entrega en un solo lugar.",
+  metadataBase: new URL(siteUrl),
+  title: {
+    default: `${siteName} — Encuentra el mejor precio para tus servicios`,
+    template: `%s · ${siteName}`,
+  },
+  description: siteDescription,
+  applicationName: siteName,
+  category: "business",
+  keywords: [
+    "marketplace de servicios",
+    "cotizaciones",
+    "presupuestos",
+    "profesionales",
+    "Manta",
+    "Ecuador",
+    "freelancers",
+    "servicios locales",
+  ],
+  authors: [{ name: "¿CuántoMeCuesta?" }],
+  openGraph: {
+    type: "website",
+    locale: "es_EC",
+    alternateLocale: ["en_US"],
+    url: "/",
+    siteName,
+    title: `${siteName} — Encuentra el mejor precio para tus servicios`,
+    description: siteDescription,
+  },
+  twitter: {
+    card: "summary",
+    title: `${siteName} — Encuentra el mejor precio para tus servicios`,
+    description: siteDescription,
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
 export default async function RootLayout({

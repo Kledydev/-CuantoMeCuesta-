@@ -278,6 +278,17 @@
     "events": "Events",
     "other": "Other"
   },
+  "notFound": {
+    "title": "We couldn't find this page",
+    "subtitle": "The link may be mistyped or the page may no longer exist. Go back home or browse the available requests.",
+    "home": "Go home",
+    "explore": "Browse requests"
+  },
+  "errorState": {
+    "title": "Something went wrong",
+    "subtitle": "We couldn't load this section. Try again; if the problem persists, come back in a moment.",
+    "reference": "Reference"
+  },
   "errors": {
     "required": "This field is required.",
     "invalidEmail": "Enter a valid email.",

@@ -278,6 +278,17 @@
     "events": "Eventos",
     "other": "Otros"
   },
+  "notFound": {
+    "title": "No encontramos esta página",
+    "subtitle": "Puede que el enlace esté mal escrito o que la página ya no exista. Vuelve al inicio o explora las solicitudes disponibles.",
+    "home": "Ir al inicio",
+    "explore": "Explorar solicitudes"
+  },
+  "errorState": {
+    "title": "Algo salió mal",
+    "subtitle": "No pudimos cargar esta sección. Inténtalo de nuevo; si el problema sigue, vuelve en un momento.",
+    "reference": "Referencia"
+  },
   "errors": {
     "required": "Este campo es obligatorio.",
     "invalidEmail": "Ingresa un correo válido.",
