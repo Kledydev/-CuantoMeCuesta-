@@ -91,15 +91,9 @@ function HeroCard() {
         </Button>
       </div>
 
-      <div className="card absolute -left-6 -top-6 hidden items-center gap-2 px-4 py-3 sm:flex">
-        <span className="grid size-8 place-items-center rounded-full bg-emerald-50 text-emerald-600">
-          <Check className="size-4" />
-        </span>
-        <div>
-          <p className="text-xs font-bold text-slate-900">$50 – $1,000</p>
-          <p className="text-[10px] text-slate-500">{t("common.budget")}</p>
-        </div>
-      </div>
+      <p className="mt-3 text-center text-[11px] font-medium uppercase tracking-widest text-slate-400">
+        {t("landing.exampleLabel")}
+      </p>
     </div>
   );
 }
